@@ -1,21 +1,21 @@
-# woodenfish
+# Woodenfish
 
-A new Flutter project.
+A Flutter digital wooden fish with tap-triggered sounds and a counter.
 
-## Getting Started
+![Woodenfish](assets/muyu.png)
 
-This project is a starting point for a Flutter application.
+## Run on Android
 
-A few resources to get you started if this is your first Flutter project:
+Install Flutter 3.41.2, JDK 17 or 21, and the Android SDK. Check the setup with `flutter doctor`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```sh
+flutter pub get
+flutter run
+flutter build apk --debug
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+For a signed release, create an ignored `android/keystore.properties` with your own `storeFile`, `storePassword`, `keyAlias`, and `keyPassword`.
 
+## License
 
-## Local release signing
-
-To sign release builds, create an ignored keystore.properties in the Android Gradle root (android/ for Flutter projects). Set storeFile, storePassword, keyAlias and keyPassword. Use your own signing key.
+Pixmori-owned source code is available under the [MIT License](LICENSE). Third-party code, dependencies, and media assets retain their original terms.
