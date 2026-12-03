@@ -17,3 +17,16 @@ subprojects {
 tasks.register("clean", Delete) {
     delete rootProject.buildDir
 }
+
+// alipay_kit_android 6.0.0 still declares its namespace only in the manifest.
+subprojects { subproject ->
+    if (subproject.name == 'alipay_kit_android') {
+        subproject.plugins.withId('com.android.library') {
+            subproject.androidComponents.finalizeDsl { androidDsl ->
+                if (!androidDsl.namespace) {
+                    androidDsl.namespace = 'io.github.v7lin.alipay_kit_android'
+                }
+            }
+        }
+    }
+}
