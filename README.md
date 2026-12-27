@@ -2,6 +2,8 @@
 
 A Flutter digital wooden fish with tap-triggered sounds and a counter.
 
+[![Download on APKPure](https://img.shields.io/badge/Android-Download%20on%20APKPure-3DDC84?logo=android&logoColor=white)](https://apkpure.com/p/com.pixmori.woodenfish)
+
 ![Woodenfish](assets/muyu.png)
 
 ## Run on Android
